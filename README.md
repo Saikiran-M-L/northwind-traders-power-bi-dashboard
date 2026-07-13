@@ -64,11 +64,11 @@ Add exported dashboard screenshots to an `assets` folder and retain the followin
 
 ### Executive Overview
 
-![Executive Overview](assets/executive-overview.png)
+<img width="1892" height="1058" alt="Dashboard-1" src="https://github.com/user-attachments/assets/a3bac2f6-048d-440c-a971-04fcaa11b97a" />
 
 ### People, Delivery and Execution
 
-![People, Delivery and Execution](assets/people-delivery-execution.png)
+<img width="1902" height="1062" alt="Dashboard-2" src="https://github.com/user-attachments/assets/e2392781-b1da-4635-9496-90ba34a94976" />
 
 ---
 
@@ -227,41 +227,6 @@ A total of **21 orders**, approximately **2.5% of all orders**, remain unshipped
 - **Decomposition Tree** for root-cause and contribution analysis.
 - **Interactive slicers** for dynamic filtering and Top-N exploration.
 - **Geospatial visualization** for country and regional sales analysis.
-
----
-
-## Suggested Repository Structure
-
-```text
-northwind-traders-power-bi-dashboard/
-|
-|-- README.md
-|-- Northwind_Traders_Dashboard.pbix
-|-- data/
-|   |-- raw/
-|   `-- processed/
-|-- assets/
-|   |-- executive-overview.png
-|   |-- people-delivery-execution.png
-|   `-- data-model.png
-|-- documentation/
-|   `-- Northwind_Traders_Project_Report.pdf
-`-- dax/
-    `-- measures.md
-```
-
-> The structure above is a recommended GitHub layout. Rename files and folders to match the actual project repository.
-
----
-
-## How to Use the Project
-
-1. Clone or download the repository.
-2. Open `Northwind_Traders_Dashboard.pbix` in Power BI Desktop.
-3. Update the data-source path if the model cannot locate the dataset.
-4. Select **Refresh** to reload the data.
-5. Use the Year, Quarter, Month, Region, and Top-N slicers to explore performance.
-6. Use the decomposition tree to drill down from management level to employee, customer region, and product category.
 
 ---
 
